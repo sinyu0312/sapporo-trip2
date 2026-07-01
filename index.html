@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>낭만 가득 홋카이도 3박 4일 여행 일정표</title>
+    <style>
+        body {
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #2b2e35;
+            background-color: #faf9f6;
+            line-height: 1.6;
+        }
+        
+        /* 상단 타이틀 배너 */
+        .header-banner {
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+            color: #ffffff;
+            text-align: center;
+        }
+        .header-banner h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+        }
+        .header-banner p {
+            margin: 8px 0 0 0;
+            font-size: 14px;
+            color: #cbd5e0;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* 일자별 카드 카드 스타일 */
+        .day-block {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+            margin-bottom: 25px;
+            padding: 20px;
+            border: 1px solid #e2e8f0;
+        }
+        
+        /* 일자별 헤더 */
+        .day-title-container {
+            border-bottom: 2px solid #5a67d8;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+        }
+        .day-badge {
+            display: inline-block;
+            background-color: #5a67d8;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 3px 10px;
+            border-radius: 4px;
+            margin-right: 8px;
+        }
+        .day-title {
+            display: inline-block;
+            font-size: 18px;
+            font-weight: bold;
+            color: #2d3748;
+        }
+        .day-location {
+            font-size: 13px;
+            color: #718096;
+            margin-top: 6px;
+        }
+
+        /* 타임라인 항목 */
+        .timeline-item {
+            margin-bottom: 14px;
+        }
+        .timeline-item:last-child {
+            margin-bottom: 0;
+        }
+        
+        .time-badge {
+            display: inline-block;
+            font-weight: bold;
+            font-size: 13px;
+            color: #4c51bf;
+            background-color: #ebf4ff;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 8px;
+            min-width: 55px;
+            text-align: center;
+        }
+        
+        /* 식사 및 추천 태그 */
+        .meal-tag {
+            background-color: #feebc8;
+            color: #c05621;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 8px;
+            display: inline-block;
+        }
+        
+        .rec-tag {
+            background-color: #e6fffa;
+            color: #234e52;
+            font-weight: bold;
+            font-size: 13px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            margin-right: 8px;
+            display: inline-block;
+        }
+
+        .event-title {
+            font-size: 15px;
+            font-weight: bold;
+            color: #1a202c;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .event-desc {
+            font-size: 14px;
+            color: #4a5568;
+            margin: 4px 0 0 75px;
+        }
+        .event-desc-no-time {
+            font-size: 14px;
+            color: #4a5568;
+            margin: 4px 0 0 0px;
+            padding-left: 10px;
+            border-left: 3px solid #e2e8f0;
+        }
+
+        /* 추천 일정 박스 */
+        .recommendation-block {
+            background-color: #f7fafc;
+            border-left: 4px solid #319795;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-radius: 0 6px 6px 0;
+        }
+        
+        .rec-item {
+            margin-bottom: 10px;
+        }
+        .rec-item:last-child {
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-banner">
+        <h1>HOKKAIDO TRAVEL ITINERARY</h1>
+        <p>낭만 가득 홋카이도 3박 4일 여행 일정표</p>
+    </div>
+
+    <div class="container">
+        <!-- DAY 1 -->
+        <div class="day-block">
+            <div class="day-title-container">
+                <span class="day-badge">DAY 1</span>
+                <div class="day-title">삿포로 & 스스키노 시내 중심가 구경</div>
+                <div class="day-location">📍 위치: 신치토세 공항 ➔ 삿포로 시내 중심가 이동</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">09:20</span>
+                <span class="event-title">비행기 탑승</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">11:50</span>
+                <span class="event-title">신치토세 공항 도착 & 이동</span>
+                <div class="event-desc">입국 수속을 마치고 숙소가 있는 삿포로 시내(스스키노)로 리무진 버스나 기차를 타고 이동합니다.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">13:00</span>
+                <span class="event-title">스스키노(삿포로 내 번화가) 도착</span>
+                <div class="event-desc">삿포로에서 가장 화려하고 번화한 중심가이자, 우리 숙소가 있는 곳이에요!</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="meal-tag">점심 식사</span>
+                <span class="event-title">바삭한 텐동(튀김덮밥) & 카페 방문</span>
+                <div class="event-desc-no-time">갓 튀겨내어 겉은 바삭하고 속은 촉촉한 일본식 튀김덮밥!</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">15:00</span>
+                <span class="event-title">숙소 체크인</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">15:30</span>
+                <span class="event-title">오도리 공원 & 백화점 산책</span>
+                <div class="event-desc">삿포로 도심 한가운데 길게 뻗은 오도리 공원을 걷고, 근처 백화점에서 구경해요.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="meal-tag">저녁 식사</span>
+                <span class="event-title">뜨끈한 스키야키 또는 샤브샤브</span>
+                <div class="event-desc-no-time"> 소고기를 달콤 짭조름한 국물에 살짝 익혀 먹는 든든한 저녁!</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">19:00</span>
+                <span class="event-title">다누키코지 상점가 & TV탑 야경</span>
+                <div class="event-desc">지붕이 있어 걷기 편한 다누키코지 상점 골목을 구경하고, 삿포로 TV탑 전망대 방문해서 삿포로 시내 야경을 구경해요.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">21:00</span>
+                <span class="event-title">숙소 복귀 후 휴식</span>
+            </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="day-block">
+            <div class="day-title-container">
+                <span class="day-badge">DAY 2</span>
+                <div class="day-title">알록달록 꽃밭, 비에이 & 후라노 버스투어</div>
+                <div class="day-location">📍 위치: 삿포로에서 동북쪽 산악/들판 지역으로 버스 여행</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">07:30</span>
+                <span class="event-title">출발지 집합</span>
+                <div class="event-desc">가이드님과 만나는 약속 장소에 늦지 않게 도착해서 버스에 탑승해요.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">07:40</span>
+                <span class="event-title">버스 출발</span>
+                <div class="event-desc">중간에 휴게소에 들러 여유롭게 이동합니다. ☕</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">10:00</span>
+                <span class="event-title">팜도미타 (70분 체류)</span>
+                <div class="event-desc">보랏빛 라벤더와 무지갯빛 알록달록한 꽃들이 지평선 끝까지 펼쳐진 그림 같은 정원이에요.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">11:50</span>
+                <span class="event-title">청의호수 (40분 체류)</span>
+                <div class="event-desc">신비롭고 영롱한 에메랄드빛 푸른 물을 자랑하는, 찍는 대로 작품이 되는 신기한 호수입니다.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="meal-tag">점심 식사</span>
+                <span class="event-title">호텔 식사 (라멘, 스테이크, 돈가스 등)</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">14:20</span>
+                <span class="event-title">사계채의 언덕 (50분 체류)</span>
+                <div class="event-desc">넓은 언덕 전체가 거대한 꽃카펫처럼 펼쳐진 곳이에요. 탁 트인 자연을 보며 힐링하는 시간!</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">15:30</span>
+                <span class="event-title">패치워크 차창 관람</span>
+                <div class="event-desc">유명 CF에 나왔던 예쁜 나무들과 들판을 버스 창밖으로 편안하게 감상하며 감상에 젖어보세요. (이후 휴게소 경유)</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">18:00</span>
+                <span class="event-title">스스키노 시내 복귀</span>
+                <div class="event-desc">하루 종일 알찼던 대자연 투어를 마치고 다시 안전하게 삿포로 중심가로 돌아옵니다.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="meal-tag">저녁 식사</span>
+                <span class="event-title">홋카이도 특산 '징기스칸' 양고기 구이</span>
+                <div class="event-desc-no-time">삿포로 여행의 하이라이트! 잡내 없이 부드럽고 고소한 양고기를 투구 모양 불판에 지글지글 구워 먹는 최고의 별미예요 🐑</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">20:00</span>
+                <span class="event-title">숙소 복귀 후 휴식</span>
+            </div>
+        </div>
+
+        <!-- DAY 3 -->
+        <div class="day-block">
+            <div class="day-title-container">
+                <span class="day-badge">DAY 3</span>
+                <div class="day-title">낭만 가득한 바닷가 마을, 오타루 여행</div>
+                <div class="day-location">📍 위치: 삿포로에서 서북쪽 해안가(오타루)로 이동</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">오전</span>
+                <span class="event-title">미정 (자유 일정)</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">오후</span>
+                <span class="event-title">미정 (자유 일정)</span>
+            </div>
+            
+            <!-- 오타루 추천 정보 블록 -->
+            <div class="recommendation-block">
+                <div class="rec-item">
+                    <span class="rec-tag">추천 점심</span>
+                    <span class="event-title">홋카이도 명물 '스프카레'</span>
+                    <div class="event-desc-no-time">일반 카레와 다르게 국물처럼 자작하고 깊은 맛이 일품! 큼직하게 구워진 신선한 야채와 고기가 어우러진 깊은 맛의 카레예요.</div>
+                </div>
+                <div class="rec-item" style="margin-top: 12px;">
+                    <span class="rec-tag">추천 스팟</span>
+                    <span class="event-title">오타루 오르골 박물관 구경</span>
+                    <div class="event-desc-no-time">오타루에는 아기자기하고 예쁜 오르골들이 가득한 '오르골 박물관'과 아기자기한 상점 거리가 있어요 🎵</div>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="meal-tag">저녁 식사</span>
+                <span class="event-title">스시 또는 카이센동 (해산물 덮밥)</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">19:00</span>
+                <span class="event-title">저녁 식사 후 오타루 운하 밤산책</span>
+                <div class="event-desc">어스름한 밤이 되면 옛 창고 건물을 따라 주황색 가스등이 켜져요. ✨</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">21:00</span>
+                <span class="event-title">숙소 복귀 및 휴식</span>
+                <div class="event-desc">8시쯤에 오타루를 떠나 삿포로 숙소로 복귀합니다. 🚌</div>
+            </div>
+        </div>
+
+        <!-- DAY 4 -->
+        <div class="day-block">
+            <div class="day-title-container">
+                <span class="day-badge">DAY 4</span>
+                <div class="day-title">마지막 쇼핑 및 귀국</div>
+                <div class="day-location">📍 위치: 스스키노 시내 ➔ 신치토세 공항 ➔ 한국 인천공항</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">08:00</span>
+                <span class="event-title">돈키호테 쇼핑</span>
+                <div class="event-desc">아침 일찍 서둘러 기념품, 일본 필수 간식거리, 유명 파스나 영양제 등을 쇼핑해요 🛍️</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">09:30</span>
+                <span class="event-title">공항을 향해 출발</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">10:30</span>
+                <span class="event-title">신치토세 공항 도착</span>
+                <div class="event-desc">짐을 부치고 탑승 수속을 마친 뒤, 공항 면세점에서 마지막 구경을 해요.</div>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">12:55</span>
+                <span class="event-title">비행기 탑승</span>
+            </div>
+            
+            <div class="timeline-item">
+                <span class="time-badge">16:00</span>
+                <span class="event-title">한국 도착 (인천공항)</span>
+          
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
